@@ -1,6 +1,4 @@
-# Resume documentation
 
-***
 After reading this document you will understand how to create your own resume using HTML, CSS and a bit of JS.
 Resume contains next blocks or sections of information: **contacts** section, **profile** section, **skills**, **likes** and **dislikes** section and **timeline** or **expirience** section.
 ## `<head>`section
