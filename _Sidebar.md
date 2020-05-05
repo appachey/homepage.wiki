@@ -1,3 +1,13 @@
-<p>[Homepage](https://github.com/appachey/homepage/wiki)<\p>
-<p>[Resume documentation](https://github.com/appachey/homepage/wiki/Resume-documentation)<\p>
-<p>[`<head>` section](https://github.com/appachey/homepage/wiki/Resume-documentation#headsection)<\p>
+[Homepage](https://github.com/appachey/homepage/wiki)  
+[Resume documentation](https://github.com/appachey/homepage/wiki/Resume-documentation)  
+&nbsp;&nbsp;&nbsp;&nbsp;[`<head>` section](https://github.com/appachey/homepage/wiki/Resume-documentation#headsection)  
+&nbsp;&nbsp;&nbsp;&nbsp;[`<body>` section](https://github.com/appachey/homepage/wiki/Resume-documentation#body-section)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`<main>` section](https://github.com/appachey/homepage/wiki/Resume-documentation#main-section)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Content](https://github.com/appachey/homepage/wiki/Resume-documentation#content)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[First name, Second name, Job](https://github.com/appachey/homepage/wiki/Resume-documentation#first-name-second-name-job)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Contacts section](https://github.com/appachey/homepage/wiki/Resume-documentation#contacts-section)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Contact element](https://github.com/appachey/homepage/wiki/Resume-documentation#contact-element)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Profile section](https://github.com/appachey/homepage/wiki/Resume-documentation#profile-section)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Skills, Likes, Dislikes section](https://github.com/appachey/homepage/wiki/Resume-documentation#skills-likes-dislikes-section)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Timeline and Experience](https://github.com/appachey/homepage/wiki/Resume-documentation#timline-and-experience-section)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Event elements](https://github.com/appachey/homepage/wiki/Resume-documentation#event-elements)
