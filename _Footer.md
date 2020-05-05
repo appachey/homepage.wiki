@@ -1,1 +1,0 @@
-Take a look at the [Resume documentation](https://github.com/appachey/homepage/wiki/Resume-documentation)
